@@ -40,8 +40,17 @@ Know someone who fits? Tag them or pass it on.
 - **[insert start date]** — a date or "immediate start"
 - **Rate / salary** — add a range or "competitive salary" line if you want to lead with it
 
-## Image (hero options)
-_Filled in after generation — see below._
+## Image (two hero options generated)
+Photorealistic 16:9 hero image — civil project engineer in high-vis PPE on an Australian civil/road site, with a total-station survey instrument, earthworks and road formation. Generated with Higgsfield (`marketing_studio_image`). Pick one and attach it to the LinkedIn post.
+
+- **Option A** — job ID `b32bbe63-2afe-4ddc-ad29-db1442cf9bd8`
+  https://d8j0ntlcm91z4.cloudfront.net/user_3Dfvr5c4VUE7ElH3XW8T2LZL7VC/hf_20260802_043417_b32bbe63-2afe-4ddc-ad29-db1442cf9bd8.png
+- **Option B** — job ID `b1fe331f-7a9d-498d-a6f0-12cb102fefc1`
+  https://d8j0ntlcm91z4.cloudfront.net/user_3Dfvr5c4VUE7ElH3XW8T2LZL7VC/hf_20260802_043417_b1fe331f-7a9d-498d-a6f0-12cb102fefc1.png
+
+Both are viewable/downloadable from the Higgsfield workspace. (The image files aren't committed to the repo — the CDN host is blocked by this environment's egress policy, so they couldn't be pulled in here.)
+
+**Image prompt used:** Photorealistic wide landscape photograph for a recruitment advertisement. A civil project engineer in full PPE — white hard hat, orange and navy high-visibility long-sleeve work shirt with reflective strips, safety glasses — standing on a civil and road infrastructure construction site in Australia, holding a rugged tablet and rolled engineering drawings, reviewing progress with focus. Mid-ground: a total station survey instrument on a tripod, civil earthworks, an excavator and new road formation with concrete kerbing. Background: regional Australian landscape with scattered gum trees and wide open sky with light cloud. Warm natural daylight, sharp focus, professional documentary photography, natural realistic colours, high detail. No text, no logos, no company branding.
 
 ## Notes
 - Contact CTA uses the confirmed 3LA address: Enquiries@3la.com.au
