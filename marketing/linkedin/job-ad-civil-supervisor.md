@@ -40,8 +40,17 @@ Know someone who fits? Tag them or pass it on.
 - **[insert start date]** — a date or "immediate start"
 - **Rate** — add a day rate or "competitive rate" line if you want to lead with it
 
-## Image (hero options)
-_Filled in after generation — see below._
+## Image (two hero options generated)
+Photorealistic 16:9 hero image — civil supervisor in high-vis PPE on a general Australian civil/road-construction site (earthworks, excavator, road formation — no mining camp). Generated with Higgsfield (`marketing_studio_image`). Pick one and attach it to the LinkedIn post.
+
+- **Option A** — job ID `94c78deb-22c0-4e7f-8082-7900ed243829`
+  https://d8j0ntlcm91z4.cloudfront.net/user_3Dfvr5c4VUE7ElH3XW8T2LZL7VC/hf_20260802_032413_94c78deb-22c0-4e7f-8082-7900ed243829.png
+- **Option B** — job ID `9a15dcb8-2989-441a-b510-d6e8b08238de`
+  https://d8j0ntlcm91z4.cloudfront.net/user_3Dfvr5c4VUE7ElH3XW8T2LZL7VC/hf_20260802_032413_9a15dcb8-2989-441a-b510-d6e8b08238de.png
+
+Both are viewable/downloadable from the Higgsfield workspace. (The image files aren't committed to the repo — the CDN host is blocked by this environment's egress policy, so they couldn't be pulled in here.)
+
+**Image prompt used:** Photorealistic wide landscape photograph for a recruitment advertisement. An experienced civil construction supervisor in full PPE — white hard hat, orange and navy high-visibility long-sleeve work shirt with reflective strips, safety glasses — standing confidently on a civil earthworks and road construction site in Australia, holding rolled site drawings and a rugged tablet, calmly reviewing the work. Mid-ground: a yellow excavator and civil crew working graded earthworks, road base and drainage pits. Background: regional Australian landscape with scattered gum trees, concrete kerbing and new road formation, wide open sky with light cloud. Warm natural daylight, fine dust in the air, sharp focus, professional documentary photography, natural realistic colours, high detail. No text, no logos, no company branding.
 
 ## Notes
 - Contact CTA uses the confirmed 3LA address: Enquiries@3la.com.au
